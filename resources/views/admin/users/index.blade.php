@@ -1,9 +1,9 @@
 @extends('layouts.admin')
 
-@section('title', 'User List')
+@section('title', 'One to One relationship')
 
 @section('content')
-    <h2>User List</h2>
+    <h2>User List(one to one relationship)</h2>
     <a href="{{ route('one-to-one.create') }}" class="btn btn-primary mb-3">Add User</a>
 
     @if (session('success'))

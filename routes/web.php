@@ -1,6 +1,8 @@
 <?php
 
+use App\Http\Controllers\Admin\CloudinaryImageController;
 use App\Http\Controllers\OneToOneRelationController;
+use App\Http\Controllers\PostCommentController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -19,3 +21,11 @@ Route::get('/', function () {
 });
 
 Route::resource('one-to-one', OneToOneRelationController::class);
+// one to many relationship
+Route::resource('post-comment', PostCommentController::class);
+
+// Route::resource('images', ImageController::class);
+
+Route::get('upload', [CloudinaryImageController::class, 'index'])->name('upload.index');
+Route::get('upload/create', [CloudinaryImageController::class, 'showForm'])->name('upload.create');
+Route::post('upload', [CloudinaryImageController::class, 'upload'])->name('upload.store');

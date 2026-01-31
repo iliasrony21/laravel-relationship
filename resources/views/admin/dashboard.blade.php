@@ -5,6 +5,7 @@
 
 @section('content')
 <div class="row g-3">
+    <h1 class="text-center fw-700">All Relationship Practice here</h1>
     <div class="col-md-3">
         <div class="card shadow-sm">
             <div class="card-body">
