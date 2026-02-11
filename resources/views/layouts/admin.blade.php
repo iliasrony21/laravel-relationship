@@ -69,7 +69,7 @@
         <li class="nav-item">
             <a href="{{ route('post-comment.index') }}"
                class="nav-link {{ request()->routeIs('post-comment.index') ? 'text-white bg-primary' : '' }}">
-               One To Many
+               One To Many Relationship
             </a>
         </li>
         <li class="nav-item">
